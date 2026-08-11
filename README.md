@@ -41,4 +41,4 @@ The manuscript is an actively edited LaTeX book project. Source corrections, cla
 
 ## License
 
-No open-source license has been assigned to this repository. Unless otherwise stated, all text, artwork, and source files remain the property of the author.
+This project is released under the [MIT License](LICENSE).
