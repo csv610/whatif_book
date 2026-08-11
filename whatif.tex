@@ -1,0 +1,248 @@
+\documentclass[11pt,openany]{book}
+\usepackage[T1]{fontenc}
+% Palatino-style text and matching mathematics for a traditional book face.
+\usepackage{newpxtext,newpxmath}
+\usepackage{amsmath}
+\usepackage{microtype}
+\usepackage[a4paper,left=1in,right=1in,top=1in,bottom=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\chaptername}{}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage{tocloft}
+\setlength{\cftchapnumwidth}{3em}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\headheight}{15pt}
+\setlength{\headsep}{25pt}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}
+\raggedbottom
+\fancyhf{}
+\fancyhead[L]{\small Chapter \thechapter}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyhead[L]{\small Chapter \thechapter}%
+  \fancyhead[R]{\thepage}%
+  \renewcommand{\headrulewidth}{0.5pt}%
+}
+\titleformat{\chapter}[block]
+  {\normalfont\huge\bfseries\color{blue}}
+  {}
+  {0pt}
+  {}
+\titlespacing*{\chapter}{0pt}{20pt}{20pt}
+
+\newenvironment{answer}{\noindent\textbf{The answer.}\quad}{}
+
+\title{What If? --- Hypothetical Questions in Science}
+\author{Chaman Singh Verma}
+\date{}
+
+\begin{document}
+\frontmatter
+\newgeometry{margin=0pt}
+\begin{titlepage}
+  \thispagestyle{empty}
+  \noindent\makebox[\paperwidth][c]{%
+    \includegraphics[height=\paperheight,keepaspectratio]{frontpage.png}%
+  }
+\end{titlepage}
+\restoregeometry
+
+\chapter*{Preface}
+
+Every question in science begins with the word \emph{what}. What keeps the planets in orbit? What happens inside a star? But some of the most instructive questions go one step further and replace the world as we know it with a world that differs in a single detail. What if the Earth stopped rotating? What if the Moon were gone? What if the Sun suddenly became a black hole?
+
+These are \emph{counterfactual} questions. We cannot perform them as experiments, but we can often estimate their consequences because physical laws apply consistently in imagined worlds. If we know the mass of the Earth, the speed of its rotation, and the strength of its gravity, then \emph{whatever} the Earth does with that rotation, the consequences can be followed by arithmetic.
+
+That is the spirit of this book. Each chapter takes a single hypothetical question, states it bluntly, and then answers it the way a physicist would: identify the relevant laws, write down the numbers, and see where they lead --- without sparing the reader the uncomfortable or even absurd conclusions. Some answers are surprising, some are fatal, and a few are quietly beautiful.
+
+The book is organised into nine parts --- the universe and physics, mathematics and logic, the Earth and nature, biology and the human body, artificial intelligence and technology, civilization and society, consciousness and philosophy, a set of important questions, and a final group of bonus questions --- because every counterfactual question, whatever its subject, obeys the same discipline: think what would have to be true for the question to make sense, and then follow it.
+
+All of the calculations here are order-of-magnitude estimates of the kind working scientists use every day. The constants are real; the arithmetic is honest; the worlds in which the arithmetic is done are imaginary.
+
+\vspace{2em}
+\noindent
+Chaman Singh Verma
+
+\clearpage
+\setcounter{tocdepth}{0}
+\setcounter{secnumdepth}{0}
+\tableofcontents
+\mainmatter
+
+%=============================================================
+\part{Universe and Physics}
+%=============================================================
+
+\input{chapters/chapter-001}
+\input{chapters/chapter-002}
+\input{chapters/chapter-003}
+\input{chapters/chapter-004}
+\input{chapters/chapter-005}
+\input{chapters/chapter-006}
+\input{chapters/chapter-007}
+\input{chapters/chapter-008}
+\input{chapters/chapter-009}
+\input{chapters/chapter-010}
+\input{chapters/chapter-011}
+\input{chapters/chapter-012}
+\input{chapters/chapter-013}
+\input{chapters/chapter-014}
+\input{chapters/chapter-015}
+\input{chapters/chapter-016}
+\input{chapters/chapter-017}
+\input{chapters/chapter-018}
+\part{Mathematics and Logic}
+\part{Mathematics and Logic}
+%=============================================================
+
+\input{chapters/chapter-019}
+\input{chapters/chapter-020}
+\input{chapters/chapter-021}
+\input{chapters/chapter-022}
+\input{chapters/chapter-023}
+\input{chapters/chapter-024}
+\input{chapters/chapter-025}
+\input{chapters/chapter-026}
+\input{chapters/chapter-027}
+\input{chapters/chapter-028}
+\part{Earth and Nature}
+\part{Earth and Nature}
+%=============================================================
+
+\input{chapters/chapter-029}
+\input{chapters/chapter-030}
+\input{chapters/chapter-031}
+\input{chapters/chapter-032}
+\input{chapters/chapter-033}
+\input{chapters/chapter-034}
+\input{chapters/chapter-035}
+\input{chapters/chapter-036}
+\input{chapters/chapter-037}
+\input{chapters/chapter-038}
+\input{chapters/chapter-039}
+\input{chapters/chapter-040}
+\input{chapters/chapter-041}
+\input{chapters/chapter-042}
+\input{chapters/chapter-043}
+\part{Biology and the Human Body}
+\part{Biology and the Human Body}
+%=============================================================
+
+\input{chapters/chapter-044}
+\input{chapters/chapter-045}
+\input{chapters/chapter-046}
+\input{chapters/chapter-047}
+\input{chapters/chapter-048}
+\input{chapters/chapter-049}
+\input{chapters/chapter-050}
+\input{chapters/chapter-051}
+\input{chapters/chapter-052}
+\input{chapters/chapter-053}
+\input{chapters/chapter-054}
+\input{chapters/chapter-055}
+\input{chapters/chapter-056}
+\input{chapters/chapter-057}
+\input{chapters/chapter-058}
+\part{AI, Computers and Technology}
+\part{AI, Computers and Technology}
+%=============================================================
+
+\input{chapters/chapter-059}
+\input{chapters/chapter-060}
+\input{chapters/chapter-061}
+\input{chapters/chapter-062}
+\input{chapters/chapter-063}
+\input{chapters/chapter-064}
+\input{chapters/chapter-065}
+\input{chapters/chapter-066}
+\input{chapters/chapter-067}
+\input{chapters/chapter-068}
+\input{chapters/chapter-069}
+\input{chapters/chapter-070}
+\input{chapters/chapter-071}
+\input{chapters/chapter-072}
+\input{chapters/chapter-073}
+\part{Civilization and Society}
+\part{Civilization and Society}
+%=============================================================
+
+\input{chapters/chapter-074}
+\input{chapters/chapter-075}
+\input{chapters/chapter-076}
+\input{chapters/chapter-077}
+\input{chapters/chapter-078}
+\input{chapters/chapter-079}
+\input{chapters/chapter-080}
+\input{chapters/chapter-081}
+\input{chapters/chapter-082}
+\input{chapters/chapter-083}
+\input{chapters/chapter-084}
+\input{chapters/chapter-085}
+\input{chapters/chapter-086}
+\input{chapters/chapter-087}
+\input{chapters/chapter-088}
+\part{Consciousness, Reality and Philosophy}
+\part{Consciousness, Reality and Philosophy}
+%=============================================================
+
+\input{chapters/chapter-089}
+\input{chapters/chapter-090}
+\input{chapters/chapter-091}
+\input{chapters/chapter-092}
+\input{chapters/chapter-093}
+\input{chapters/chapter-094}
+\input{chapters/chapter-095}
+\input{chapters/chapter-096}
+\input{chapters/chapter-097}
+\input{chapters/chapter-098}
+\part{Important Questions}
+\part{Important Questions}
+%=============================================================
+
+The following questions extend the book toward problems that will shape the coming century: planetary habitability, public health, artificial intelligence, climate, governance, and the nature of mind. They are not chosen because they are exotic. They are chosen because their answers would change what humanity can survive, build, or become.
+
+%=============================================================
+\input{chapters/chapter-099}
+\input{chapters/chapter-100}
+\input{chapters/chapter-101}
+\input{chapters/chapter-102}
+\input{chapters/chapter-103}
+\input{chapters/chapter-104}
+\input{chapters/chapter-105}
+\input{chapters/chapter-106}
+\input{chapters/chapter-107}
+\input{chapters/chapter-108}
+\input{chapters/chapter-109}
+\input{chapters/chapter-110}
+\input{chapters/chapter-111}
+\input{chapters/chapter-112}
+\input{chapters/chapter-113}
+\input{chapters/chapter-114}
+\input{chapters/chapter-115}
+\part{Bonus Questions}
+\part{Bonus Questions}
+%=============================================================
+
+The hundred questions that make up this book's main parts were chosen by the author. The following ten were written first, before the list of a hundred existed, and each is a complete answer in its own right. They did not fit the numbering of the hundred, so they sit here --- a small appendix of worlds that refused to be counted.
+
+%=============================================================
+\input{chapters/chapter-116}
+\input{chapters/chapter-117}
+\input{chapters/chapter-118}
+\input{chapters/chapter-119}
+\input{chapters/chapter-120}
+\input{chapters/chapter-121}
+\input{chapters/chapter-122}
+\input{chapters/chapter-123}
+\input{chapters/chapter-124}
+\input{chapters/chapter-125}
+\input{chapters/chapter-126}
+\end{document}

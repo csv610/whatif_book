@@ -1,0 +1,30 @@
+\chapter{What if a machine could determine whether any statement was true or false?}
+%=============================================================
+
+A machine that answers, correctly and finally, "is this statement true or false?" for any statement at all. The promise is the end of disagreement; the reality is that G\"odel proved such a machine cannot exist.
+
+\section{The impossibility}
+
+G\"odel's incompleteness theorem showed that any consistent system strong enough to do arithmetic contains statements that are true but cannot be proved within the system --- and more: there are statements that the system can neither prove nor refute. A machine is a formal system, or a simulation of one, and any machine that works by rules inherits the limit. There will always be statements --- built from its own structure, in the classic self-referential style --- that it cannot classify. The oracle that answers everything is not merely unbuilt; it is unbuildable, by a theorem as solid as arithmetic itself.
+
+\section{What could be built instead}
+
+What can be built is a machine that determines truth within stated limits: it can prove everything provable in its formal system and identify statements that remain undecidable there. Such machines include theorem provers and verification tools. Their limitation follows from G\"odel's result: extending the rules can settle some statements, but the extended system acquires its own undecidable statements.
+
+\section{The verdict}
+
+A machine that could decide the truth of any statement is ruled out by G\"odel's incompleteness theorem --- not by engineering limits but by logic itself. What is possible is a machine that proves everything provable and names what it cannot, drawing its own horizon honestly. The dream of a perfect oracle is the dream of a mind without limits; the reality is a machine that, like every mind, has a boundary --- and that knows where the boundary is.
+
+\section{What incompleteness actually says}
+
+G\"odel's theorem applies to formal systems that are sufficiently expressive to describe elementary arithmetic, effectively axiomatized, and consistent. It does not say that every sentence is unknowable, or that mathematics is arbitrary. It says that for any one such system there are statements that are true in the intended interpretation but cannot be proved using that system's own rules. A stronger system may prove the statement, but it will acquire its own undecidable sentences.
+
+This creates a hierarchy rather than a single wall. A theorem prover can be extended with new axioms, supplied with facts from an oracle, or asked to reason in a richer language. Each extension increases its reach while changing the system whose theorems it certifies. The machine can become more powerful indefinitely, but it cannot become a final system that contains every truth about arithmetic and also proves its own consistency by its own methods.
+
+\section{Decision, proof, and computation}
+
+Truth and decidability are not the same. Some questions have definite answers but no algorithm that always halts with those answers. The halting problem gives a direct computational example: no general program can inspect every program and correctly decide whether it will eventually stop. A universal truth machine would solve this problem as a special case, so the limitation is not confined to philosophical statements.
+
+Practical verification remains extraordinarily useful because real specifications are narrower than all possible mathematics. A compiler can check a safety property, a theorem prover can certify a numerical algorithm, and a model checker can exhaust a finite state space. The lesson is not to abandon automation but to state its boundary precisely. A trustworthy machine says what it has proved, what assumptions it used, and which questions remain outside its decision procedure.
+
+%=============================================================
