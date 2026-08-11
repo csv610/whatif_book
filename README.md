@@ -4,6 +4,8 @@
 
 The book is written for curious general readers who want accessible explanations without separating imagination from scientific discipline.
 
+![Front page of *What If? — Hypothetical Questions in Science*](frontpage.png)
+
 ## Contents
 
 The book contains 126 chapters across nine parts:
