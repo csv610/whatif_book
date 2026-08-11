@@ -31,39 +31,6 @@ The book contains 126 chapters across nine parts:
 └── README.md
 ```
 
-## Building the book
-
-A TeX distribution with the following packages is required:
-
-- `newpxtext` and `newpxmath` for Palatino-style text and mathematics
-- `amsmath`
-- `booktabs`
-- `enumitem`
-- `fancyhdr`
-- `geometry`
-- `graphicx`
-- `hyperref`
-- `microtype`
-- `titlesec`
-- `tocloft`
-- `xcolor`
-
-With `latexmk` installed, build the document with:
-
-```sh
-latexmk -pdf whatif.tex
-```
-
-Alternatively, run LaTeX several times so that the table of contents is updated:
-
-```sh
-pdflatex whatif.tex
-pdflatex whatif.tex
-pdflatex whatif.tex
-```
-
-Generated auxiliary files and the rendered PDF are excluded from version control by `.gitignore`.
-
 ## Editorial approach
 
 The chapters use a popular-science style: concise explanations, equations where they clarify scale, and explicit distinctions between robust physical consequences and uncertain social outcomes. The scenarios are hypothetical, but the constants and governing principles are intended to remain physically grounded.
